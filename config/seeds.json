@@ -1,0 +1,76 @@
+{
+  "apify_pilot": {
+    "proxy_country_code": "GB",
+    "uk_strict_hashtags": [
+      "ukelectrician",
+      "gassafe",
+      "ukconstruction",
+      "ukcarpenter"
+    ],
+    "results_per_hashtag": 10
+  },
+  "uk_strong_signals": [
+    "gas safe", "gassafe", "oftec", "watersafe",
+    "niceic", "napit", "select scotland", "18th edition", "part p", "eicr",
+    "checkatrade", "mybuilder", "trustatrader", "rated people", "fmb", "cscs",
+    "onthetools", "on the tools", "britishtradesmen", "fix radio",
+    "screwfix", "toolstation", "worcester bosch", "vaillant",
+    "united kingdom", "unitedkingdom", "🇬🇧", "🏴󠁧󠁢󠁳󠁣󠁴󠁿", "🏴󠁧󠁢󠁷󠁬󠁳󠁿"
+  ],
+  "uk_medium_signals": [
+    "ukplumber", "plumbinguk", "ukelectrician", "electricianuk",
+    "ukbuilder", "ukbricklayer", "ukcarpenter", "joineryuk",
+    "ukconstruction", "constructionuk", "newbuilduk", "siteworkuk",
+    "uktrades", "uktradesman", "tradestok", "tradesman",
+    "sparky", "sparkylife", "chippy", "brickie", "bodgejob",
+    "gasengineer", "gas engineer", "heating engineer", "boilerservice",
+    "combi boiler", "consumer unit", "1st fix", "2nd fix",
+    "bespokejoinery", "groundworks", "kerblaying", "kerblayer",
+    "skirting", "architrave", "enquiries", "£"
+  ],
+  "uk_locations": [
+    "london", "manchester", "birmingham", "leeds", "glasgow", "liverpool",
+    "bristol", "sheffield", "newcastle", "nottingham", "leicester", "coventry",
+    "edinburgh", "cardiff", "belfast", "brighton", "reading", "southampton",
+    "worcester", "northumberland", "yorkshire", "essex", "kent", "surrey",
+    "sussex", "hampshire", "lancashire", "cheshire", "devon", "cornwall",
+    "dorset", "norfolk", "suffolk", "berkshire", "hertfordshire", "midlands",
+    "scotland", "wales", "england", "bitton", "uk"
+  ],
+  "non_uk_penalties": [
+    "usa", "united states", "texas", "florida", "california", "new york",
+    "ohio", "michigan", "canada", "ontario", "toronto",
+    "australia", "sydney", "melbourne", "brisbane", "qld", "nsw",
+    "tradie", "licensed and bonded", "breaker panel", "breaker box",
+    "hvac tech", "abn", "llc", "$"
+  ],
+  "noise_blacklist": [
+    "diy homeowner", "our reno", "house reno", "renovating our home",
+    "1930s house", "recruitment agency", "we are hiring", "job board",
+    "meme page", "funny clips", "repost account", "tool shop", "wholesale supplier"
+  ],
+  "trade_roles": {
+    "plumber": [
+      "plumber", "plumbing", "gas safe", "gassafe", "gas engineer", "gasengineer",
+      "heating", "boiler", "boilerservice", "radiator", "bathroom fitter",
+      "burstpipe", "leak", "worcester", "vaillant", "cylinder", "copper pipe"
+    ],
+    "electrician": [
+      "electrician", "ukelectrician", "electrical", "sparky", "sparkylife",
+      "niceic", "napit", "eicr", "consumer unit", "rewire", "wiring",
+      "18th edition", "sockets", "electricalwork"
+    ],
+    "builder": [
+      "builder", "bricklayer", "brickwork", "ukbricklayer", "brickie",
+      "construction", "ukconstruction", "constructionuk", "newbuilduk",
+      "groundworks", "kerblayer", "kerblaying", "kerbing", "extension",
+      "loft conversion", "plasterer", "screed", "siteworkuk"
+    ],
+    "joiner": [
+      "joiner", "joinery", "bespokejoinery", "joinerydetails", "carpenter",
+      "ukcarpenter", "carpentry", "chippy", "timberframing", "timber framing",
+      "1st fix", "2nd fix", "skirting", "architrave", "kitchen fitter",
+      "wardrobes", "staircase", "madecarpentry", "customcarpentry"
+    ]
+  }
+}
