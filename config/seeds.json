@@ -1,13 +1,25 @@
 {
-  "apify_pilot": {
+  "apify_option_b": {
     "proxy_country_code": "GB",
-    "uk_strict_hashtags": [
-      "ukelectrician",
+    "results_per_hashtag": 25,
+    "hashtags": [
       "gassafe",
+      "boilerservice",
+      "heatingengineer",
+      "bathroomfitter",
+      "ukelectrician",
+      "sparkylife",
+      "consumerunit",
+      "niceic",
+      "ukbricklayer",
       "ukconstruction",
-      "ukcarpenter"
-    ],
-    "results_per_hashtag": 10
+      "groundworks",
+      "newbuilduk",
+      "ukcarpenter",
+      "bespokejoinery",
+      "siteworkuk",
+      "chippy"
+    ]
   },
   "uk_strong_signals": [
     "gas safe", "gassafe", "oftec", "watersafe",
@@ -23,10 +35,10 @@
     "ukconstruction", "constructionuk", "newbuilduk", "siteworkuk",
     "uktrades", "uktradesman", "tradestok", "tradesman",
     "sparky", "sparkylife", "chippy", "brickie", "bodgejob",
-    "gasengineer", "gas engineer", "heating engineer", "boilerservice",
-    "combi boiler", "consumer unit", "1st fix", "2nd fix",
-    "bespokejoinery", "groundworks", "kerblaying", "kerblayer",
-    "skirting", "architrave", "enquiries", "£"
+    "gasengineer", "gas engineer", "heating engineer", "heatingengineer",
+    "boilerservice", "combi boiler", "consumer unit", "consumerunit",
+    "1st fix", "2nd fix", "bespokejoinery", "groundworks", "kerblaying",
+    "kerblayer", "skirting", "architrave", "enquiries", "£"
   ],
   "uk_locations": [
     "london", "manchester", "birmingham", "leeds", "glasgow", "liverpool",
@@ -35,7 +47,7 @@
     "worcester", "northumberland", "yorkshire", "essex", "kent", "surrey",
     "sussex", "hampshire", "lancashire", "cheshire", "devon", "cornwall",
     "dorset", "norfolk", "suffolk", "berkshire", "hertfordshire", "midlands",
-    "scotland", "wales", "england", "bitton", "uk"
+    "scotland", "wales", "england", "uk"
   ],
   "non_uk_penalties": [
     "usa", "united states", "texas", "florida", "california", "new york",
@@ -52,13 +64,14 @@
   "trade_roles": {
     "plumber": [
       "plumber", "plumbing", "gas safe", "gassafe", "gas engineer", "gasengineer",
-      "heating", "boiler", "boilerservice", "radiator", "bathroom fitter",
-      "burstpipe", "leak", "worcester", "vaillant", "cylinder", "copper pipe"
+      "heating", "heatingengineer", "boiler", "boilerservice", "radiator",
+      "bathroom fitter", "bathroomfitter", "burstpipe", "leak", "worcester",
+      "vaillant", "cylinder", "copper pipe"
     ],
     "electrician": [
       "electrician", "ukelectrician", "electrical", "sparky", "sparkylife",
-      "niceic", "napit", "eicr", "consumer unit", "rewire", "wiring",
-      "18th edition", "sockets", "electricalwork"
+      "niceic", "napit", "eicr", "consumer unit", "consumerunit", "rewire",
+      "wiring", "18th edition", "sockets", "electricalwork"
     ],
     "builder": [
       "builder", "bricklayer", "brickwork", "ukbricklayer", "brickie",
@@ -70,7 +83,7 @@
       "joiner", "joinery", "bespokejoinery", "joinerydetails", "carpenter",
       "ukcarpenter", "carpentry", "chippy", "timberframing", "timber framing",
       "1st fix", "2nd fix", "skirting", "architrave", "kitchen fitter",
-      "wardrobes", "staircase", "madecarpentry", "customcarpentry"
+      "wardrobes", "staircase", "customcarpentry"
     ]
   }
 }
