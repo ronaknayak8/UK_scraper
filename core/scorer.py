@@ -12,7 +12,25 @@ UK_PHONE_RE = re.compile(
 )
 EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 UK_DOMAIN_RE = re.compile(r"(?:https?://)?(?:www\.)?[a-z0-9-]+\.(?:co\.uk|org\.uk|uk)\b", re.I)
+WEBSITE_RE = re.compile(
+    r"(?:https?://[^\s|,;]+|"
+    r"(?:www\.)?[a-z0-9-]+(?:\.[a-z0-9-]+)*\.(?:co\.uk|org\.uk|uk|com|net|org|io|me|ee|gle)(?:/[^\s|,;]*)?)",
+    re.I,
+)
 NON_UK_COUNTRIES = {"US", "AU", "CA", "NZ", "ZA", "IE", "IN", "PH", "BR", "MX"}
+
+
+def extract_bio_website(text: str) -> str:
+    """Extracts a clickable website from bio text while ignoring email domains."""
+    cleaned = EMAIL_RE.sub(" ", text or "")
+    for match in WEBSITE_RE.findall(cleaned):
+        url = match.rstrip(".,);:]!?")
+        if "tiktok.com" in url.lower():
+            continue
+        if not url.lower().startswith(("http://", "https://")):
+            url = "https://" + url
+        return url
+    return ""
 
 
 def normalize_apify_item(raw: dict) -> dict:
@@ -34,13 +52,15 @@ def normalize_apify_item(raw: dict) -> dict:
     bio_link = author.get("bioLink")
     if isinstance(bio_link, dict):
         bio_link = bio_link.get("link") or ""
+    bio_exact = (author.get("signature") or "").replace("\n", " | ").strip()
+    bio_link = (bio_link or "").strip() or extract_bio_website(bio_exact)
 
     return {
         "account_id": str(author.get("id") or handle),
         "handle": f"@{handle.lower()}" if handle else "",
         "display_name": (author.get("nickName") or "").strip(),
-        "bio_exact": (author.get("signature") or "").replace("\n", " | ").strip(),
-        "bio_link": (bio_link or "").strip(),
+        "bio_exact": bio_exact,
+        "bio_link": bio_link,
         "followers": int(author.get("fans") or 0),
         "video_count": int(author.get("video") or 0),
         "location_created": (raw.get("locationCreated") or "").upper().strip(),
